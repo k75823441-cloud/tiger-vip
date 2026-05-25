@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TIGER VIP 1LAKH KEY GEN</title>
+    <style>
+        body { background: #000; color: #0f0; font-family: monospace; padding: 20px; }
+        textarea { width: 100%; height: 300px; background: #222; color: #0f0; border: 1px solid #0f0; }
+        button { background: #0f0; color: #000; border: none; padding: 10px 20px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>🐅 TIGER VIP KEY GENERATOR (1 LAKH KEYS)</h1>
+    <button onclick="generateKeys()">GENERATE 1 LAKH KEYS</button>
+    <p>Niche aapki keys aayengi, inhe copy kar lena:</p>
+    <textarea id="keyOutput" readonly></textarea>
+
+    <script>
+        function generateKeys() {
+            let keys = "";
+            for (let i = 0; i < 100000; i++) {
+                let k = Math.random().toString(36).substr(2, 6).toUpperCase() + "-" + 
+                        Math.random().toString(36).substr(2, 6).toUpperCase() + "-" + 
+                        Math.random().toString(36).substr(2, 4).toUpperCase();
+                keys += k + "\n";
+            }
+            document.getElementById("keyOutput").value = keys;
+        }
+    </script>
+</body>
+</html>
